@@ -1,0 +1,58 @@
+llm:
+  provider: ollama
+  model: "qwen2.5:7b"          # change this to switch models -- no code changes needed
+  host: "http://localhost:11434"
+  temperature: 0.7
+  max_tokens: 2048
+  timeout_seconds: 120
+  stream: true
+
+embedding:
+  model: "nomic-embed-text"    # powers semantic memory search
+  host: "http://localhost:11434"
+  timeout_seconds: 60
+
+memory:
+  db_path: "data/ace_memory.db"
+  auto_learn: true             # set false to disable automatic fact extraction
+  semantic_top_k: 3
+  semantic_min_score: 0.5
+  max_preferences_in_context: 25
+
+system:
+  name: "A.C.E"
+  log_level: "INFO"            # set to DEBUG to also print logs to the terminal
+  log_file: "logs/ace.log"
+  session_history_limit: 20
+  workspace_dir: "workspace"
+
+tts:
+  enabled: true
+  voice: "en-GB-RyanNeural"  # British male neural voice -- JARVIS-like
+  rate: "-10%"               # slightly slower, clearer
+  pitch: "-4Hz"              # slightly lower, more authoritative
+  volume: "+10%"
+  auto_speak: true           # speak all A.C.E responses when voice mode is active
+
+websocket:
+  enabled: true
+  host: "localhost"
+  port: 7777              # Next.js dashboard connects to ws://localhost:7777
+
+weather:
+  city: "Johannesburg"         # set to your city -- Open-Meteo geocodes it, no API key needed
+  enabled: true
+  timeout_seconds: 10
+
+briefing:
+  enabled: true
+  time: "08:00"                # 24-hour HH:MM, local time
+  disk_path: "C:\\"            # C:\\ on Windows, / on Linux/macOS
+
+monitor:
+  enabled: true
+  interval_seconds: 60         # how often the background monitor checks system state
+  alert_on_high_cpu: true
+  alert_on_low_battery: true
+  alert_on_low_disk: true
+

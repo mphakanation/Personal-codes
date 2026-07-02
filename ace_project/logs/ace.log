@@ -1,0 +1,396 @@
+2026-06-26 08:01:16,519 [INFO] ace.orchestrator: Agent registered: security
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: planning
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: coding
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: research
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: automation
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: notification
+2026-06-26 08:01:16,520 [INFO] ace.orchestrator: Agent registered: vision
+2026-06-26 08:01:21,286 [INFO] ace.ws_server: WebSocket server starting on ws://localhost:7777
+2026-06-26 08:01:21,287 [INFO] ace.intelligence.scheduler: Background scheduler started.
+2026-06-26 08:01:21,310 [INFO] websockets.server: server listening on 127.0.0.1:7777
+2026-06-26 08:01:21,310 [INFO] websockets.server: server listening on [::1]:7777
+2026-06-26 08:01:21,310 [INFO] ace.ws_server: WebSocket server live on ws://localhost:7777
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: security
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: planning
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: coding
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: research
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: automation
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: notification
+2026-06-26 08:05:36,718 [INFO] ace.orchestrator: Agent registered: vision
+2026-06-26 08:05:41,006 [INFO] ace.ws_server: WebSocket server starting on ws://localhost:7777
+2026-06-26 08:05:41,007 [INFO] ace.intelligence.scheduler: Background scheduler started.
+2026-06-26 08:05:41,017 [INFO] websockets.server: server listening on [::1]:7777
+2026-06-26 08:05:41,017 [INFO] websockets.server: server listening on 127.0.0.1:7777
+2026-06-26 08:05:41,017 [INFO] ace.ws_server: WebSocket server live on ws://localhost:7777
+2026-06-26 08:09:52,366 [WARNING] ace.semantic_memory: Semantic search skipped (embedding unavailable): Could not reach embedding model 'nomic-embed-text' at http://localhost:11434. Run: ollama pull nomic-embed-text (404 Client Error: Not Found for url: http://localhost:11434/api/embeddings)
+2026-06-26 08:12:47,999 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-26 08:13:48,973 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-26 08:14:49,886 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-26 08:15:50,885 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-26 08:22:50,237 [INFO] websockets.server: connection open
+2026-06-26 08:22:50,238 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 08:22:50,745 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-26 08:22:50,747 [INFO] websockets.server: connection open
+2026-06-26 08:22:50,747 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 08:35:09,726 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-26 08:38:58,201 [INFO] websockets.server: connection open
+2026-06-26 08:38:58,201 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 08:49:01,095 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-26 08:50:02,093 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-26 08:56:07,720 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-26 08:58:09,518 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-26 08:59:10,424 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-26 09:00:11,449 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-26 09:01:12,355 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-26 09:08:27,338 [WARNING] ace.semantic_memory: Semantic search skipped (embedding unavailable): Could not reach embedding model 'nomic-embed-text' at http://localhost:11434. Run: ollama pull nomic-embed-text (404 Client Error: Not Found for url: http://localhost:11434/api/embeddings)
+2026-06-26 09:10:20,980 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: security
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: planning
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: coding
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: research
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: automation
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: notification
+2026-06-26 09:12:41,871 [INFO] ace.orchestrator: Agent registered: vision
+2026-06-26 09:12:46,582 [INFO] ace.ws_server: WebSocket server starting on ws://localhost:7777
+2026-06-26 09:12:46,582 [INFO] ace.intelligence.scheduler: Background scheduler started.
+2026-06-26 09:12:46,603 [INFO] websockets.server: server listening on [::1]:7777
+2026-06-26 09:12:46,603 [INFO] websockets.server: server listening on 127.0.0.1:7777
+2026-06-26 09:12:46,603 [INFO] ace.ws_server: WebSocket server live on ws://localhost:7777
+2026-06-26 09:12:49,841 [INFO] websockets.server: connection open
+2026-06-26 09:12:49,842 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 09:26:15,730 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-26 09:26:16,573 [INFO] websockets.server: connection open
+2026-06-26 09:26:16,573 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 09:26:17,076 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-26 09:26:17,077 [INFO] websockets.server: connection open
+2026-06-26 09:26:17,077 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-26 09:28:56,178 [WARNING] ace.semantic_memory: Semantic search skipped (embedding unavailable): Could not reach embedding model 'nomic-embed-text' at http://localhost:11434. Run: ollama pull nomic-embed-text (404 Client Error: Not Found for url: http://localhost:11434/api/embeddings)
+2026-06-26 09:29:34,811 [WARNING] ace.semantic_memory: Semantic search skipped (embedding unavailable): Could not reach embedding model 'nomic-embed-text' at http://localhost:11434. Run: ollama pull nomic-embed-text (404 Client Error: Not Found for url: http://localhost:11434/api/embeddings)
+2026-06-26 09:32:05,126 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-26 09:35:07,969 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-26 11:26:20,675 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-26 15:12:28,807 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (20%) -- not charging'}
+2026-06-26 15:17:33,568 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (19%) -- not charging'}
+2026-06-26 15:22:38,405 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (18%) -- not charging'}
+2026-06-26 15:26:42,135 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (17%) -- not charging'}
+2026-06-26 15:31:46,864 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (16%) -- not charging'}
+2026-06-26 15:36:51,874 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (15%) -- not charging'}
+2026-06-26 15:40:55,766 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (14%) -- not charging'}
+2026-06-26 15:43:58,724 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (13%) -- not charging'}
+2026-06-26 15:47:01,719 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (12%) -- not charging'}
+2026-06-26 15:53:07,785 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (11%) -- not charging'}
+2026-06-26 15:58:12,773 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (10%) -- not charging'}
+2026-06-26 16:02:16,688 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (9%) -- not charging'}
+2026-06-26 16:06:20,504 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (8%) -- not charging'}
+2026-06-26 16:10:24,444 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (7%) -- not charging'}
+2026-06-27 12:35:43,354 [INFO] ace.intelligence.scheduler: System alerts resolved: {'Battery low (6%) -- not charging'}
+2026-06-27 12:36:34,014 [ERROR] websockets.server: opening handshake failed
+Traceback (most recent call last):
+  File "C:\Users\thudi\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\server.py", line 356, in conn_handler
+    await connection.handshake(
+    ...<3 lines>...
+    )
+  File "C:\Users\thudi\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\server.py", line 142, in handshake
+    async with self.send_context(expected_state=CONNECTING):
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thudi\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 965, in send_context
+    raise self.protocol.close_exc from original_exc
+websockets.exceptions.ConnectionClosedError: no close frame received or sent
+2026-06-27 12:36:34,080 [INFO] websockets.server: connection open
+2026-06-27 12:36:34,080 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-27 17:09:12,320 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-27 18:56:43,648 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 18:57:44,458 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 18:58:45,246 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 18:59:46,021 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:00:46,953 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 19:07:52,922 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 19:08:53,771 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 19:09:54,591 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 19:10:55,477 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:11:56,349 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 19:13:57,924 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 19:14:58,796 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 19:15:59,916 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 19:18:01,639 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 19:21:04,700 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 19:23:06,863 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 19:25:08,829 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:26:09,749 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:27:10,753 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:28:11,572 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 19:33:15,977 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:34:16,812 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:35:17,685 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 19:36:18,707 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:37:19,771 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:38:20,831 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:41:24,118 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 19:42:25,063 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:44:27,275 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:46:29,222 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:47:30,326 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 19:50:33,338 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:51:34,386 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:53:36,431 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 19:55:38,499 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 19:56:39,580 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 19:57:40,346 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 19:59:42,138 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:00:42,895 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:01:43,776 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 20:03:45,662 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:04:46,502 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:06:48,258 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:07:49,182 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:12:53,635 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:13:54,532 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:14:55,366 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:16:57,075 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:17:58,079 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:18:59,014 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:21:00,644 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:22:01,488 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:23:02,382 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:24:03,306 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:25:04,202 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:26:05,042 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 20:29:08,030 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:30:09,100 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:31:10,052 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:32:10,742 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (94%)'}
+2026-06-27 20:33:11,558 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:34:12,450 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 20:37:15,059 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (95%)'}
+2026-06-27 20:39:16,851 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (96%)'}
+2026-06-27 20:40:17,725 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 20:41:18,522 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-27 20:42:19,333 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-27 20:43:20,216 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-27 20:44:21,116 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-27 20:47:23,622 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 20:50:26,125 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 20:51:26,857 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:54:29,373 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 20:55:30,289 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 20:56:31,151 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 20:57:31,962 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 20:59:33,712 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:01:35,521 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 21:05:38,908 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:08:41,488 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:19:50,693 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:20:51,538 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 21:25:55,931 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:26:56,876 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 21:28:58,479 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 21:29:59,223 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:33:01,944 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-27 21:36:04,677 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:37:05,635 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:39:07,340 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:41:08,995 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:43:10,737 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:45:12,356 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:51:17,253 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 21:55:20,577 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 21:56:21,377 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 21:57:22,243 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 22:05:28,735 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:06:29,552 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (93%)'}
+2026-06-27 22:11:33,624 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:14:36,278 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 22:17:38,806 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:18:39,743 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 22:19:40,553 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:20:41,324 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 22:21:42,086 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:25:45,555 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 22:26:46,392 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-27 22:27:47,333 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 22:35:54,330 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 22:37:55,912 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-27 22:39:57,623 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-27 23:57:14,011 [INFO] websockets.server: connection open
+2026-06-27 23:57:14,013 [INFO] ace.ws_server: Dashboard connected (1 clients)
+2026-06-28 02:26:39,138 [INFO] ace.ws_server: Dashboard disconnected (0 clients)
+2026-06-28 12:45:22,390 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 12:46:23,481 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 12:48:25,527 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 12:52:30,048 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 12:53:31,334 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 12:55:33,784 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 12:58:37,275 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 13:11:51,615 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 13:28:10,444 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 13:36:19,647 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 13:37:20,753 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 13:38:21,863 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 13:39:23,015 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 13:40:24,214 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 13:50:35,643 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 13:52:37,876 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 13:55:41,206 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 13:56:42,362 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 14:00:47,052 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 14:02:49,487 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 14:03:50,707 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 14:04:51,912 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 14:09:57,839 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 14:12:00,006 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 14:14:02,319 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:15:03,466 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 14:16:04,596 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 14:17:05,762 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:21:10,450 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 14:24:14,066 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:25:15,283 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 14:26:16,479 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 14:33:24,749 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:34:25,980 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 14:44:36,717 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:45:37,913 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 14:48:41,568 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 14:49:42,764 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 14:51:45,142 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 14:52:46,360 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 14:55:50,032 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 14:57:52,405 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 14:58:53,504 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 15:00:55,641 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:01:56,724 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 15:04:59,732 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:06:00,925 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 15:08:03,332 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:09:04,443 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 15:10:05,575 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:28:26,650 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 15:31:29,873 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 15:34:33,320 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 15:37:36,980 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:39:39,392 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 15:47:48,873 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 15:53:55,479 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 15:56:59,031 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:00:02,529 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:01:03,565 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:04:07,116 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:10:14,058 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:11:15,228 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 16:12:16,447 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:13:17,630 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 16:14:18,809 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:15:19,908 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 16:18:23,408 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:26:32,650 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 16:27:33,876 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:28:35,097 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:30:37,524 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 16:34:42,468 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 16:36:44,701 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:37:45,712 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 16:39:47,684 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:40:48,803 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 16:41:50,014 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 16:42:51,252 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 16:43:52,408 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 16:54:04,071 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 16:59:09,710 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:08:20,610 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:09:21,812 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 17:14:27,705 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:16:29,920 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 17:19:33,334 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:23:38,264 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:25:40,690 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 17:26:41,929 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:33:50,447 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:38:56,350 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:43:00,979 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 17:44:02,061 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 17:48:06,707 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (85%)'}
+2026-06-28 18:00:20,336 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 18:03:23,840 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:07:28,641 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:09:30,986 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:11:33,196 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 18:12:34,381 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:14:36,817 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:36:01,235 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (86%)'}
+2026-06-28 18:43:09,516 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:49:16,688 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:50:17,867 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:51:19,076 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 18:52:20,254 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:53:21,416 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:54:22,630 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:55:23,837 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:56:25,063 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 18:58:27,530 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 18:59:28,713 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 19:00:29,863 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 19:01:31,076 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 19:03:33,536 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 19:04:34,715 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 19:06:36,922 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 19:13:44,510 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 19:23:56,255 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 19:24:57,482 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:26:59,850 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 19:28:00,983 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:29:02,101 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 19:30:03,231 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:35:09,088 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 19:38:12,434 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 19:41:15,930 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:44:19,517 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 19:46:21,913 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:53:30,286 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-28 19:54:31,486 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 19:55:32,692 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 19:58:36,462 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 19:59:37,695 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 20:00:38,909 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 20:01:40,115 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:02:41,350 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:03:42,464 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:11:52,202 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:12:53,429 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-28 20:19:00,837 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:22:04,514 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-28 20:26:09,369 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:28:11,757 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:35:19,429 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:39:24,264 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
+2026-06-28 20:44:30,228 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:49:36,002 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:51:38,436 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:52:39,585 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:54:42,077 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:55:43,280 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:56:44,515 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 20:57:45,751 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 20:58:47,003 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 20:59:48,214 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:01:50,627 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:04:54,275 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:05:55,514 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 21:08:59,180 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 21:10:00,395 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:12:02,843 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 21:13:04,100 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:14:05,339 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (87%)'}
+2026-06-28 21:17:09,075 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (88%)'}
+2026-06-28 21:21:13,878 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:22:15,096 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:24:17,513 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:27:21,050 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:29:23,308 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:34:28,599 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:36:30,996 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (89%)'}
+2026-06-28 21:37:32,110 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (90%)'}
+2026-06-28 21:38:33,367 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (91%)'}
+2026-06-28 21:39:34,460 [INFO] ace.intelligence.scheduler: System alerts resolved: {'RAM usage is high (92%)'}
